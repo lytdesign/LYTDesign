@@ -93,7 +93,7 @@ LYTGrid's most developed implementation today lives inside QuraLYT, refined thro
 
 Rather than building isolated applications, I am building a connected ecosystem of products that share one design language, one philosophy, and one commitment to thoughtful software.
 
-<img src="assets/products.svg" alt="QuraLYT: an ad-free, accessibility-focused Quran reading and reflection experience, in active development. TrackLYT: a local first progress tracking platform designed around clarity, privacy and reliable digital workflow management." width="100%" />
+<img src="assets/products.svg" alt="QuraLYT: an ad-free, accessibility-focused Quran reading and reflection experience, available on Android with iOS in preparation. TrackLYT: a local first progress tracking platform designed around clarity, privacy and reliable digital workflow management." width="100%" />
 
 <div align="center">
 
